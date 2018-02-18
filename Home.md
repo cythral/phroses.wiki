@@ -1,1 +1,3 @@
 Welcome to the Phroses wiki!  Phroses is a multi-site content management system and dispatcher.  Originally closed source and called Webnos, it has gone through many iterations since its creation in 2012.  The goal of Phroses is to make the task of creating and managing multiple websites on a single server an easy task.  On top of that, Phroses aims to be extensible and secure.  
+
+[See future features/ideas](https://github.com/cythral/phroses/wiki/Feature-Ideas).
