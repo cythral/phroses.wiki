@@ -25,12 +25,13 @@ composer create-project cythral/phroses <directory> --no-dev
 ```
 
 ## From Source
-To install from source, simply clone the repo, and install the dependencies:
+To install from source, simply clone the repo, install the dependencies and create the .developer file:
 
 ```bash
 git clone https://github.com/cythral/phroses.git <directory>
 cd <directory>
 composer install
+touch .developer
 ```
 
-
+The .developer file is used to tell apache to direct requests to src/phroses.php instead of phroses.phar.  To create the phroses.phar, do: ```composer run build```
