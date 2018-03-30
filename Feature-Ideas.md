@@ -4,6 +4,7 @@ This page is a repository for ideas to be added in future versions that don't ha
 - Theme Manager
 - Users system
 - 2-Factor Authentication
+- Logging system
 - Lazy load / paginate uploads and pages
 - Ability to search pages and uploads
 - Ability to sort pages and uploads
