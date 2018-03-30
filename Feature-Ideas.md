@@ -5,6 +5,7 @@ This page is a repository for ideas to be added in future versions that don't ha
 - Users system
 - 2-Factor Authentication
 - Logging system
+- Header management
 - Lazy load / paginate uploads and pages
 - Ability to search pages and uploads
 - Ability to sort pages and uploads
